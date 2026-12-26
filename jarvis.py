@@ -50,7 +50,7 @@ def sendEmail(to,content):
     server=smtplib.SMTP("smtp.gmail.com",587)
     server.ehlo()
     server.starttls()
-    server.login('nahidcebd@gmail.com','123456/n/789')
+    server.login('nahidcebd@gmail.com','123456/789')
     server.sendmail('nahidcebd@gmail.com',to,content)
     server.close()
 
